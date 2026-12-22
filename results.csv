@@ -1,0 +1,6 @@
+factor,value,log_odds
+income,19.1905,-1.3443
+debt_ratio,0.4576,-0.9159
+enquiries,2.0,-0.235
+credit_age_years,8.8428,0.1819
+missed_payments,0.0,0.5853

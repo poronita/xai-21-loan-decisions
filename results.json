@@ -1,0 +1,27 @@
+[
+  {
+    "factor": "income",
+    "value": 19.1905,
+    "log_odds": -1.3443
+  },
+  {
+    "factor": "debt_ratio",
+    "value": 0.4576,
+    "log_odds": -0.9159
+  },
+  {
+    "factor": "enquiries",
+    "value": 2.0,
+    "log_odds": -0.235
+  },
+  {
+    "factor": "credit_age_years",
+    "value": 8.8428,
+    "log_odds": 0.1819
+  },
+  {
+    "factor": "missed_payments",
+    "value": 0.0,
+    "log_odds": 0.5853
+  }
+]
